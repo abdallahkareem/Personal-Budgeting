@@ -89,10 +89,5 @@ Personal Budgeting Software is a tool designed to help individuals effectively m
 * Budgeting basics and financial planning guides
 * Popular budgeting tools like Mint, YNAB, PocketGuard, EveryDollar, and GoodBudget
 
----
-
-## 🧑‍💻 Author
-
-Developed as part of a software project for learning and implementing financial management systems.
 
 ---
